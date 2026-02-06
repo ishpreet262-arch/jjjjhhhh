@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Signup</title>
+<style>
+body{
+background:#020617;
+font-family:Arial;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+.box{
+background:#111827;
+padding:40px;
+border-radius:15px;
+box-shadow:0 0 30px black;
+text-align:center;
+width:350px;
+}
+h2{color:#22c55e;}
+input{
+padding:14px;
+width:90%;
+margin:10px;
+border:none;
+border-radius:8px;
+background:#020617;
+color:white;
+}
+button{
+padding:14px 35px;
+background:#22c55e;
+border:none;
+border-radius:8px;
+color:white;
+font-size:16px;
+}
+a{color:#22c55e;}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h2>Create Account</h2>
+
+<form method="post">
+<input name="username" placeholder="Username" required><br>
+<input name="email" placeholder="Email" required><br>
+<input name="password" type="password" placeholder="Password" required><br>
+<button type="submit">Signup</button>
+</form>
+
+<p>Already user? <a href="/">Login</a></p>
+</div>
+</body>
+</html>

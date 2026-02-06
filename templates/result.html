@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prediction Result</title>
+
+<style>
+body{
+background:#020617;
+font-family:Arial;
+color:white;
+text-align:center;
+margin:0;
+}
+
+.header{
+background:#000814;
+padding:18px;
+font-size:26px;
+color:#22c55e;
+}
+
+.card{
+background:#111827;
+padding:40px;
+margin:40px auto;
+width:450px;
+border-radius:18px;
+box-shadow:0 0 30px black;
+}
+
+.green{color:#22c55e;font-size:22px;}
+.red{color:#ef4444;font-size:22px;}
+
+img{
+margin-top:20px;
+border-radius:10px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+background:#22c55e;
+border:none;
+color:white;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">📊 AI Prediction Result</div>
+
+<div class="card">
+<h2>{{stock}}</h2>
+
+<h3>Current Price: {{currency}} {{price}}</h3>
+<h3>Predicted Price: {{currency}} {{prediction}}</h3>
+
+{% if signal == "BUY 📈" %}
+<p class="green">{{signal}}</p>
+{% else %}
+<p class="red">{{signal}}</p>
+{% endif %}
+
+<img src="/static/graph.png" width="400">
+
+<br>
+<a href="/dashboard">
+<button>⬅ Back to Dashboard</button>
+</a>
+
+</div>
+
+</body>
+</html>
